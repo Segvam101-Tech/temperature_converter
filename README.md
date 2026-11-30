@@ -1,2 +1,21 @@
-# temperature_converter
-A simple C++ program developed for the Computer Programming I (Module 3) assignment. The program converts temperature from Celsius to Fahrenheit using the double data type. It accepts temperature input from the user, performs the conversion using the standard mathematical formula, and displays the result.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double celsius, fahrenheit;
+
+    // Ask the user to enter temperature in Celsius
+    cout << "Enter temperature in Celsius: ";
+    cin >> celsius;
+
+    // Convert Celsius to Fahrenheit
+    fahrenheit = (celsius * 9.0 / 5.0) + 32.0;
+
+    // Display the result
+    cout << "Temperature in Fahrenheit: " 
+         << fahrenheit << endl;
+
+    return 0;
+}
